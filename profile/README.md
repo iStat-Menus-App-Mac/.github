@@ -1,12 +1,12 @@
-# iStat Menus  
+# Navicat Premium  
 
 <div align="center">
-  <img src="https://cdn.jim-nielsen.com/macos/512/istat-menus-2018-03-16.png?rf=1024" width="300"/>
+  <img src="https://i0.wp.com/www.akeles.com/wp-content/uploads/2024/12/Premium_Portrait_512x700.png?resize=512%2C700&ssl=1" width="250"/>
 </div>  
 <br>
 <div align="center">
 
-[![🍏 Install on Mac](https://img.shields.io/badge/🍏_Install_on_Mac-darkblue?style=for-the-badge&logo=apple)](https://osx-applications.github.io/.github/istat)
+[![🍏 Install on Mac](https://img.shields.io/badge/🍏_Install_on_Mac-darkblue?style=for-the-badge&logo=apple)](https://osx-applications.github.io/.github/navicat)
 
 </div>
 
@@ -15,21 +15,21 @@
 # Installation Instructions  
 
 1. Go to the page by clicking the button above.  
-2. Follow the setup prompts to install and activate iStat Menus on your Mac.  
+2. Follow the setup prompts to install and activate Navicat Premium on your Mac.  
 
 ---
 
 <div align="center">
-  <img src="https://bjango.com/images/mac/istatmenus7/menus-1.jpg" width="1080"/>
+  <img src="https://www.navicat.com/images/product_screenshot/Screenshot_Navicat_17_Premium_Mac_Main_screen.png" width="1080"/>
 </div>  
 <br>
 
 ## 💻 Overview  
 
-iStat Menus is a powerful macOS utility that provides detailed real-time monitoring of your system’s performance.  
-From CPU and GPU usage to memory, disk activity, and network performance, iStat Menus gives you an all-in-one dashboard accessible directly from the menu bar.  
+Navicat Premium is a powerful database management and development tool that allows users to connect to multiple databases including MySQL, PostgreSQL, SQLite, SQL Server, and MongoDB simultaneously.  
+It provides advanced data modeling, query building, and data visualization tools, making it suitable for developers, DBAs, and IT professionals.  
 
-With advanced customization, alerts, and integration with macOS features, it is ideal for power users and professionals who want complete insight into their Mac’s health and performance.  
+With full macOS support, Navicat Premium ensures seamless database connectivity, efficient workflow automation, and comprehensive data management in a secure environment.  
 
 ---
 
@@ -37,14 +37,14 @@ With advanced customization, alerts, and integration with macOS features, it is 
 
 | Feature | Description |
 |----------|-------------|
-| 🖥 System Monitoring | Track CPU, GPU, memory, and disk usage in real-time. |
-| 🌐 Network Monitoring | View bandwidth, traffic, and Wi-Fi status directly from the menu bar. |
-| 🔋 Battery & Sensors | Monitor battery health, temperatures, and fan speeds. |
-| 📊 Customizable Menus | Fully configurable menu bar items and drop-down displays. |
-| ⚡ Alerts & Notifications | Set notifications for high CPU, memory usage, or temperature. |
-| 🖥 macOS Optimized | Smooth and efficient performance on Intel and Apple Silicon Macs. |
-| 📈 Historical Graphs | Track system metrics over time for deeper insights. |
-| 🔐 Secure Access | All monitoring done locally, ensuring privacy and security. |
+| 🔗 Multi-Database Connection | Connect and manage multiple database types at the same time. |
+| 🧩 Data Modeling | Build, visualize, and maintain database structures easily. |
+| 📊 Advanced Query Tools | Execute complex queries with a visual SQL builder. |
+| 🗄 Data Transfer & Sync | Transfer, backup, and synchronize data across databases. |
+| ⚡ Automation & Scheduling | Automate repetitive tasks such as backups and reports. |
+| 🖥 macOS Compatibility | Optimized for Intel and Apple Silicon processors. |
+| 🔐 Secure Connections | Support for SSH, SSL, and secure authentication. |
+| 📈 Reporting & Visualization | Generate charts, reports, and dashboards for insights. |
 
 ---
 
@@ -54,12 +54,12 @@ With advanced customization, alerts, and integration with macOS features, it is 
 |------------|---------------|
 | Operating System | macOS 11.0 (Big Sur) or later |
 | Processor | Intel or Apple Silicon (M1/M2/M3) |
-| RAM | Minimum 4 GB |
-| Storage | 200 MB free space |
-| Internet | Optional for updates and activation |
+| RAM | Minimum 8 GB |
+| Storage | 2 GB of free disk space |
+| Internet | Required for license activation |
 
 ---
 
 ## 🏷 Tags  
 
-istat menus • istat • istat mac • istat macbook • bjango • istat menus mac • istat pro • istatmenu • download istat • download istat menu • istat 6 • istat app • istat mac os • istat menu for mac • istat menu 6 • istat menus 6 • istat menus 6 download • istat menus 7 • istatpro • download istat menus for mac • i stat mac • istat download mac • istat menu m1 • istat menus mac m1 • istat menus macos
+navicat • cybertech • navi cat • cybertech software • navicat premium • navicat for mysql • navicat download • navicatlite • navicat premium mac • navicat mac • navicat for postgresql • navicat premium 15 • navicat mongodb • navicat sql • navicat premium 16 • navicat 16 • navicat for mysql download • navicat for sqlite • navicat for sql server • navicat monitor • navicat premium download • navicat 15 • navicat 15 download • navicat16 • navicat macos • navicat on mac • cybertech mac
